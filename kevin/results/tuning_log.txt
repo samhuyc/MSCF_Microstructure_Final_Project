@@ -1,0 +1,7 @@
+A_person3_inputs         AAPL: {'num_leaves': 15, 'min_child_samples': 200, 'lambda_l2': 0.0} rounds=116 fold RMSE=1.2933 (10s)
+A_person3_inputs         MSFT: {'num_leaves': 15, 'min_child_samples': 200, 'lambda_l2': 0.0} rounds=132 fold RMSE=1.7165 (10s)
+A_person3_inputs         NVDA: {'num_leaves': 15, 'min_child_samples': 200, 'lambda_l2': 0.0} rounds=87 fold RMSE=2.2054 (10s)
+B_all_allowed            AAPL: {'num_leaves': 63, 'min_child_samples': 200, 'lambda_l2': 10.0} rounds=158 fold RMSE=1.1930 (32s)
+B_all_allowed            MSFT: {'num_leaves': 31, 'min_child_samples': 200, 'lambda_l2': 10.0} rounds=160 fold RMSE=1.6133 (31s)
+B_all_allowed            NVDA: {'num_leaves': 63, 'min_child_samples': 200, 'lambda_l2': 10.0} rounds=87 fold RMSE=2.0728 (25s)
+done in 120.3s

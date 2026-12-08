@@ -1,0 +1,7 @@
+variant,symbol,num_leaves,min_child_samples,lambda_l2,rounds,fold_rmse_bps,n_features
+A_person3_inputs,AAPL,15,200,0.0,116,1.293332817690259,8
+A_person3_inputs,MSFT,15,200,0.0,132,1.7164633192684806,8
+A_person3_inputs,NVDA,15,200,0.0,87,2.205383044163629,8
+B_all_allowed,AAPL,63,200,10.0,158,1.1929592560852031,37
+B_all_allowed,MSFT,31,200,10.0,160,1.6133185749168482,37
+B_all_allowed,NVDA,63,200,10.0,87,2.0727785841758855,37

@@ -1,0 +1,9 @@
+check,passed,detail
+Every model input is in feature_columns.csv,True,37 features used
+No closing-quote or label column is an input,True,
+Splits are whole dates and strictly chronological,True,"train to 2020-02-14, validation to 2020-02-24"
+Opening book features equal the previous bar close,True,asserted inside Person 3 load_panel on the full grid
+Hyperparameters chosen on training dates only,True,"expanding whole-date folds inside the 10 training dates; evaluate dates 7, 8, 9, 10; pooled fold RMSE; rounds = mean best iteration x 10/9"
+All models scored on identical rows,True,"251,519 common rows"
+Placebo (shuffled-target) GBM-B has no validation skill,True,"R2 vs training mean (%): AAPL 0.15, MSFT -0.57, NVDA -0.46"
+"Within-bar features are flagged as contemporaneous (impact, not forecast)",True,the grouped permutation test in section 5 measures how much the fit relies on them

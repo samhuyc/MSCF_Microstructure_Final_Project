@@ -1,0 +1,5 @@
+-r ../flo/requirements.txt
+lightgbm>=4.3
+onnxmltools>=1.12
+onnx>=1.15
+onnxruntime>=1.17
