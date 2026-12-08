@@ -1,0 +1,35 @@
+{
+  "source_commit": "00f7f01213cae944990c28b4d70a6151249cb6b2",
+  "input_path": "sam/part1_q_output/taq_5s_full_panel.csv.gz",
+  "input_sha256": "9477fd1cd687e706e4dd1177adb033138b8a7cd9079ab42b4c136fb7279ebfd9",
+  "target": "10000 * log(mid_end / mid_open)",
+  "flow_unit": "1000 signed shares",
+  "test_outcomes_used_for_selection_or_scoring": false,
+  "common_inputs": [
+    "signed_volume",
+    "open_spread_bps",
+    "open_bid_size",
+    "open_ask_size",
+    "rv_1m_bps",
+    "open_imb",
+    "ret_10s_bps",
+    "minutes_open"
+  ],
+  "fit_dates": [
+    "2020-02-03",
+    "2020-02-04",
+    "2020-02-05",
+    "2020-02-06",
+    "2020-02-07",
+    "2020-02-10",
+    "2020-02-11",
+    "2020-02-12",
+    "2020-02-13",
+    "2020-02-14"
+  ],
+  "selection": "Prespecified; no validation tuning; test scores reserved for Person 4.",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3"
+  }
+}
